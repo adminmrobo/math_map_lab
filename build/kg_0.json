@@ -204,11 +204,11 @@
    }
   },
   {
-   "id": "lab:concept/algebraic-topology",
+   "id": "lab:concept/coordinate-geometry",
    "type": "Concept",
    "label": {
-    "ko": "대수적 위상수학",
-    "en": "Algebraic topology"
+    "ko": "좌표 (그림을 식으로)",
+    "en": "Coordinate geometry"
    },
    "page": "index",
    "anchor": "#c2",
@@ -222,7 +222,7 @@
    ],
    "match": [],
    "definition": {
-    "ko": "도형의 구멍을 군으로 센다."
+    "ko": "원을 x² + y² = 1처럼 식으로 써서 그림 문제를 계산으로 바꾼다."
    }
   },
   {
@@ -233,7 +233,7 @@
     "en": "Analytic number theory"
    },
    "page": "index",
-   "anchor": "#c2",
+   "anchor": "#c1",
    "level": 2,
    "status": "known",
    "confidence": "high",
@@ -244,15 +244,15 @@
    ],
    "match": [],
    "definition": {
-    "ko": "소수의 분포를 복소함수(제타 함수)로 본다."
+    "ko": "소수가 얼마나 드물어지는지를 곡선(복소함수)으로 본다. 리만 가설이 여기 있다."
    }
   },
   {
-   "id": "lab:concept/measure-theoretic-probability",
+   "id": "lab:concept/area-as-probability",
    "type": "Concept",
    "label": {
-    "ko": "측도론적 확률",
-    "en": "Measure-theoretic probability"
+    "ko": "넓이로 재는 확률",
+    "en": "Probability as area"
    },
    "page": "index",
    "anchor": "#c2",
@@ -266,7 +266,7 @@
    ],
    "match": [],
    "definition": {
-    "ko": "확률을 넓이처럼 엄밀하게 정의한다."
+    "ko": "종 모양 곡선 아래 넓이가 곧 확률이다. 적분(해석학)이 확률의 도구가 된다."
    }
   },
   {
@@ -277,7 +277,7 @@
     "en": "Cryptography"
    },
    "page": "index",
-   "anchor": "#fix",
+   "anchor": "#c2",
    "level": 2,
    "status": "known",
    "confidence": "high",
@@ -288,7 +288,7 @@
    ],
    "match": [],
    "definition": {
-    "ko": "소수의 성질을 알고리즘으로 바꿔 비밀을 지킨다."
+    "ko": "큰 소수 두 개를 곱한 수는 되돌려 쪼개기 어렵다는 성질을 컴퓨터 절차로 만든 것."
    }
   },
   {
@@ -854,14 +854,14 @@
    "confidence": "medium"
   },
   {
-   "s": "lab:concept/algebraic-topology",
+   "s": "lab:concept/coordinate-geometry",
    "p": "lab:relatedTo",
    "o": "lab:concept/family-alg",
    "anchor": "#c2",
    "confidence": "high"
   },
   {
-   "s": "lab:concept/algebraic-topology",
+   "s": "lab:concept/coordinate-geometry",
    "p": "lab:relatedTo",
    "o": "lab:concept/family-geo",
    "anchor": "#c2",
@@ -871,25 +871,25 @@
    "s": "lab:concept/analytic-number-theory",
    "p": "lab:relatedTo",
    "o": "lab:concept/family-num",
-   "anchor": "#c2",
+   "anchor": "#c1",
    "confidence": "high"
   },
   {
    "s": "lab:concept/analytic-number-theory",
    "p": "lab:relatedTo",
    "o": "lab:concept/family-ana",
-   "anchor": "#c2",
+   "anchor": "#c1",
    "confidence": "high"
   },
   {
-   "s": "lab:concept/measure-theoretic-probability",
+   "s": "lab:concept/area-as-probability",
    "p": "lab:relatedTo",
    "o": "lab:concept/family-ana",
    "anchor": "#c2",
    "confidence": "high"
   },
   {
-   "s": "lab:concept/measure-theoretic-probability",
+   "s": "lab:concept/area-as-probability",
    "p": "lab:relatedTo",
    "o": "lab:concept/family-prob",
    "anchor": "#c2",
@@ -952,7 +952,7 @@
    "confidence": "high"
   },
   {
-   "s": "lab:concept/analytic-number-theory",
+   "s": "lab:concept/cryptography",
    "p": "lab:demonstratedBy",
    "o": "lab:sim/mm-bridge",
    "anchor": "#c2",
@@ -1038,14 +1038,14 @@
   {
    "s": "lab:quiz/mm-c2-1",
    "p": "lab:assesses",
-   "o": "lab:concept/analytic-number-theory",
+   "o": "lab:concept/coordinate-geometry",
    "anchor": "#c2",
    "confidence": "high"
   },
   {
    "s": "lab:quiz/mm-c2-2",
    "p": "lab:assesses",
-   "o": "lab:concept/analytic-number-theory",
+   "o": "lab:concept/coordinate-geometry",
    "anchor": "#c2",
    "confidence": "high"
   },

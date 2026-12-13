@@ -20,3 +20,6 @@ from collections import Counter
 d=Counter(a for e in E for a in e)
 assert len(E)==16 and d['alg']==d['dis']==d['opt']==5 and d['logic']==2
 print('primes 25/168, steps 10→3.25→1.5625, edges 16, degrees',dict(d),'— 모두 일치')
+# ② 좌표: (0.6, 0.8)은 원 위, (1, 1)은 바깥
+assert abs(0.6**2+0.8**2-1)<1e-12 and 1**2+1**2==2
+print('좌표 검산 일치')
