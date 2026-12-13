@@ -1,0 +1,17 @@
+{
+  "series_ko": "경제·수학·최적화 · 수학 지도",
+  "title_ko": "수학 지도",
+  "site_title": "수학 지도 — 여덟 갈래와 그 사이의 다리",
+  "site_url": "https://adminmrobo.github.io/math_map_lab/",
+  "ontology": {"pages": [{"path": "index.html", "kg": true, "export": true}], "files": []},
+  "i18n": {"langs": ["ko"], "pages": {"ko": 1}, "readme_langs": ["ko"]},
+  "languages": ["ko"],
+  "items": [
+    {"id": "cover_01", "role": "cover", "path": "img/cover_01.webp", "size": [1600, 900], "characters": ["asst", "doc", "sia", "moa"], "robot": null,
+     "prompt_en": "(전체: COVER_PROMPTS_math_map_lab.md 1번)", "source_of": null, "status": "temp", "received": "2026-12-13",
+     "note": "임시 표지 — 페이지의 지도 그림과 캐릭터 팩을 코드로 찍은 것. 픽셀아트 표지로 바꿀 예정"},
+    {"id": "og_cover", "role": "og", "path": "img/og_cover.webp", "size": [1200, 630], "characters": [], "prompt_en": null, "source_of": "cover_01", "status": "temp", "received": "2026-12-13", "note": "cover_01에서 1200×630으로 자름"},
+    {"id": "thumb_01", "role": "thumb", "path": "img/thumb_01.webp", "size": [600, 338], "characters": [], "prompt_en": null, "source_of": "cover_01", "status": "temp", "received": "2026-12-13"}
+  ],
+  "updated": "2026-12-13"
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "matharium_map_of_mathematics",
+  "type": "graphic",
+  "title": "A map of mathematics — Seven families and the subjects inside them",
+  "author": [
+   {
+    "literal": "matharium"
+   }
+  ],
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     3
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/matharium_map_of_mathematics",
+   "role": "background",
+   "supports": [
+    "lab:concept/map-of-mathematics",
+    "lab:claim/most-research-crosses-two"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": false,
+    "url": false
+   },
+   "checkedBy": "사용자 제공 이미지에서 옮김. 원 게시물 주소·게시일은 받지 못함",
+   "note": "일곱 갈래와 과목 목록을 참고. 최적화 갈래, 다리, 암호학 위치는 이 페이지가 정함. 그림은 새로 그림"
+  }
+ },
+ {
+  "id": "msc2020",
+  "type": "webpage",
+  "title": "Mathematics Subject Classification 2020 (MSC2020)",
+  "author": [
+   {
+    "literal": "zbMATH Open and Mathematical Reviews"
+   }
+  ],
+  "URL": "https://msc2020.org/",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     13
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/msc2020",
+   "role": "evidence",
+   "supports": [
+    "lab:concept/msc2020",
+    "lab:claim/classification-is-a-choice"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "url": true
+   },
+   "checkedBy": "msc2020.org 안내문에서 '63 two-digit classifications' 확인 (2026-12-13)",
+   "note": "49번·90번 분류 이름은 MSC2020 목록 기준"
+  }
+ }
+]

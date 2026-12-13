@@ -1,0 +1,38 @@
+{
+ "title": "수학 지도 — 여덟 갈래와 그 사이의 다리",
+ "series": "경제·수학·최적화 · 수학",
+ "number": "0",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author",
+   "affiliation": "(주)M-Robo"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "date": "2026-12-13",
+ "version": "1.0",
+ "language": [
+  "ko"
+ ],
+ "license": "",
+ "url": "https://adminmrobo.github.io/math_map_lab/",
+ "about": [
+  "lab:concept/map-of-mathematics",
+  "lab:concept/family-opt",
+  "lab:claim/most-research-crosses-two"
+ ],
+ "basedOn": [
+  "matharium_map_of_mathematics",
+  "msc2020"
+ ],
+ "educationalLevel": "입문",
+ "learningResourceType": "interactive explainer",
+ "registry": "KG_00_registry 0.2",
+ "suggestedCitation": "안상선 (2026). 수학 지도 — 여덟 갈래와 그 사이의 다리. 경제·수학·최적화 · 수학, v1.0."
+}

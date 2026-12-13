@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>수학 지도 — 여덟 갈래와 그 사이의 다리</title>
+<meta name="ahnboat:skill" content="ai-lab-explainer-plain 1.6">
+<meta name="description" content="수학은 몇 가지일까? 기초·논리, 대수, 정수론, 기하·위상, 해석학, 이산수학, 확률·통계에 최적화를 더한 여덟 갈래를 하나의 연결망 지도로 보고, 갈래마다 연구실 해설로 바로 가는 랙 05 수학 입구 페이지입니다.">
+<meta property="og:title" content="수학 지도 — 여덟 갈래와 그 사이의 다리">
+<meta property="og:description" content="여덟 갈래의 수학을 점과 선으로 잇고, 갈래마다 연구실 해설로 안내하는 수학 입구 지도.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://adminmrobo.github.io/math_map_lab/img/og_cover.webp">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<!--@@CSS@@-->
+<style>
+:root{--terrain:#5b4a9e}
+.first3{border:2px solid var(--terrain);border-radius:12px;padding:16px 20px;margin:18px 0;background:#fff}
+.first3>b{display:block;font-size:17px;color:var(--terrain);margin-bottom:8px}
+.first3 dl{display:grid;grid-template-columns:118px 1fr;gap:8px 14px;margin:0}
+.first3 dt{font-weight:700}
+.first3 dd{margin:0;line-height:1.8}
+.first3 .nocode{margin:10px 0 0;font-size:14.5px;color:var(--muted)}
+.first3 details{margin-top:8px;font-size:14.5px}
+.first3 details summary{cursor:pointer;color:var(--info)}
+@media(max-width:620px){.first3 dl{grid-template-columns:1fr}.first3 dt{margin-top:6px}}
+.why2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.why2>div{border:1px solid var(--rule);border-radius:12px;padding:18px 20px;background:#fff;line-height:1.8}
+.why2 h4{margin:0 0 10px;font-size:16px}
+.whyb{border-left:5px solid var(--gfp)!important}
+.whyb h4{color:var(--gfp)}
+.whyb ol{margin:0;padding-left:20px}
+.whyb li{margin:6px 0}
+.whyb .easy{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:var(--gfp-soft)}
+.amath{border-left:5px solid var(--c-asst)!important}
+.amath h4{color:var(--c-asst)}
+.amath .ask{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
+.amath .ask img{width:52px;height:52px;border-radius:10px;border:2px solid var(--c-asst);background:#fff;flex:none}
+.amath .ask p{margin:0}
+.amath .sch{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--info-soft);color:var(--info);margin:4px 0 8px}
+.amath table{width:100%;border-collapse:collapse;font-size:14.5px;margin:6px 0 10px}
+.amath td{border-top:1px solid var(--rule);padding:6px 8px;vertical-align:top}
+.amath td:first-child{white-space:nowrap;font-weight:700;color:var(--stain)}
+.amath .try{background:var(--amber-soft);border-radius:8px;padding:10px 12px;font-variant-numeric:tabular-nums}
+.amath .try b{color:var(--amber)}
+@media(max-width:860px){.why2{grid-template-columns:1fr}}
+.fix{border:1px solid var(--eye);background:var(--eye-soft);border-radius:12px;padding:16px 20px;margin:16px 0;line-height:1.8}
+.fix>b{color:var(--eye);display:block;margin-bottom:6px}
+.fix ol{margin:0;padding-left:20px}
+.fix li{margin:6px 0}
+.flow4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+.flow4 div{border:1px solid var(--rule);border-radius:10px;padding:12px;background:var(--panel);font-size:14.5px;line-height:1.6}
+.flow4 div b{display:block;color:var(--terrain);margin-bottom:4px}
+@media(max-width:860px){.flow4{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.flow4{grid-template-columns:1fr}}
+section.sec{padding-top:88px}
+@media(max-width:620px){section.sec{padding-top:64px}}
+.explain li{margin:10px 0}
+.where{font-size:13.5px;color:var(--muted);margin:6px 0 0}
+.where b{color:var(--terrain)}
+.recap{border:1px dashed var(--info);background:var(--info-soft);border-radius:12px;padding:14px 18px;margin:16px 0;line-height:1.8}
+.recap>b{color:var(--info)}
+.interp{border-left:4px solid var(--c-doc);background:#faf7ff;border-radius:8px;padding:10px 14px;margin:12px 0 0;line-height:1.8}
+.interp b{color:var(--c-doc)}
+.aic{border:2px solid var(--amber);border-radius:14px;padding:18px 20px;margin:22px 0;background:#fffdf6}
+.aic>h3{margin:0 0 8px;color:var(--amber)}
+.aic .aiout{background:#f4f6f8;border-radius:10px;padding:12px 14px;font-size:15px;line-height:1.8;border:1px solid var(--rule)}
+.aic .aiout small{display:block;color:var(--muted);margin-bottom:4px}
+.aic ol{padding-left:20px}
+.aic li{margin:10px 0}
+.aic .chk{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.aic .fb{display:block;margin-top:6px;font-size:14.5px;line-height:1.7}
+/* 표지: 지도 그림 */
+.cover .frame{background:#fff}
+.cover svg.art{position:absolute;inset:0;width:100%;height:100%}
+.cover .ttl{position:absolute;left:4%;top:7%;max-width:46%}
+.cover .ttl b{display:block;font-size:clamp(20px,3.4vw,40px);line-height:1.2;color:var(--text)}
+.cover .ttl span{display:block;margin-top:6px;font-size:clamp(12px,1.5vw,16px);color:var(--muted)}
+.cover .cast4{left:4%;right:auto;bottom:16%;width:42%;justify-content:flex-start}
+.cover .cast4 img{width:24%}
+/* 지도 */
+.mapwrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:860px){.mapwrap{grid-template-columns:1fr}}
+.map{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--rule);border-radius:14px;touch-action:manipulation}
+.map .nd{cursor:pointer}
+.map .nd:focus{outline:none}
+.map .nd:focus-visible circle{stroke:var(--info);stroke-width:4}
+.map text{font-family:inherit;pointer-events:none}
+.fam{border:1px solid var(--rule);border-radius:14px;padding:16px 18px;background:#fff;line-height:1.75;min-height:200px}
+.fam h3{margin:0 0 4px;font-size:19px}
+.fam .en{font-size:13px;color:var(--muted);font-weight:500;margin-left:6px}
+.fam .badge8{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:var(--amber-soft);color:var(--amber);margin-left:6px;vertical-align:2px}
+.fam dl{display:grid;grid-template-columns:92px 1fr;gap:6px 10px;margin:10px 0}
+.fam dt{font-weight:700;color:var(--terrain);font-size:14.5px}
+.fam dd{margin:0;font-size:15px}
+@media(max-width:460px){.fam dl{grid-template-columns:1fr}.fam dt{margin-top:4px}}
+.fam .labs{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.fam .labs a{display:inline-block;font-size:14px;padding:4px 10px;border-radius:999px;border:1px solid var(--rule);text-decoration:none;color:var(--text);background:var(--panel)}
+.fam .labs a:hover{border-color:var(--terrain);color:var(--terrain)}
+.fam .empty{margin:8px 0 0;padding:10px 12px;border-radius:8px;background:var(--amber-soft);font-size:14.5px}
+.fam .nb{font-size:14px;color:var(--muted)}
+.fam .nb b{color:var(--text);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.bridge{border:1px solid var(--rule);border-radius:12px;padding:14px 16px;background:#fff;line-height:1.75;margin-top:12px}
+.bridge h4{margin:0 0 6px}
+.bridge .pairtag{font-size:13px;color:var(--muted)}
+.tblwrap table td.n{font-variant-numeric:tabular-nums;text-align:right}
+.stepbox{font-variant-numeric:tabular-nums}
+.cards5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0}
+.cards5 div{border:1px solid var(--rule);border-radius:10px;padding:10px;background:var(--panel);font-size:14px;line-height:1.55}
+.cards5 b{display:block;margin-bottom:4px}
+@media(max-width:860px){.cards5{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.cards5{grid-template-columns:1fr}}
+</style>
+<!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix -->
+</head>
+<body>
+<nav class="top" aria-label="섹션 바로가기"><div class="row">
+  <a class="logo" href="#top">수학 <i>지도</i></a>
+  <div class="links">
+    <a href="#why">왜</a><a href="#big">큰 그림</a><a href="#c1">① 여덟 갈래</a><a href="#c2">② 다리</a><a href="#c3">③ 최적화</a><a href="#aic">AI 판단</a><a href="#duel">대결</a><a href="#sum">정리</a><a href="#kg">색인</a><a href="#export">꾸러미</a>
+  </div>
+</div></nav>
+
+<!-- lab-cover -->
+<div class="cover" id="cover" data-img="cover_01"><div class="frame">
+  <svg class="art" id="coverMap" viewBox="0 0 1600 900" role="img" aria-label="여덟 갈래의 수학을 점으로, 갈래 사이의 공통 과목을 선으로 이은 지도"></svg>
+  <div class="ttl"><b>수학 지도</b><span>여덟 갈래와 그 사이의 다리</span></div>
+  <div class="cast4"><img data-mood="asst_spark" alt="" aria-hidden="true"><img data-mood="doc_board" alt="" aria-hidden="true"><img class="s" data-mood="sia_guide" alt="" aria-hidden="true"><img class="s" data-mood="moa_sparkle" alt="" aria-hidden="true"></div>
+  <span class="cover-chip">경제·수학·최적화 · 수학 입구</span>
+</div></div>
+<!-- /lab-cover -->
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="eyebrow">랙 05 · 수학 · 입구 지도</div>
+  <h1>수학 지도 — 여덟 갈래와 그 사이의 다리</h1>
+  <p class="question">수학은 모두 몇 가지일까? 그리고 그 경계는 얼마나 단단할까?</p>
+  <p class="lead">수학은 흔히 몇 개의 큰 갈래로 나눕니다. 이 페이지는 <b>기초·논리, 대수, 정수론, 기하·위상, 해석학, 이산수학, 확률·통계</b>의 일곱 갈래에 <b>최적화</b>를 더해 여덟 갈래로 그립니다. 갈래를 누르면 그 갈래를 다룬 연구실 해설로 바로 갈 수 있습니다.</p>
+  <p class="lead">오늘은 조수 <b>하루</b>가 "수학은 몇 가지예요?"라고 묻고, <b>박사</b>가 지도를 펼쳐 답합니다. 인턴 <b>시아</b>와 <b>모아</b>, 초파리 연구원과 주판봇도 함께합니다.</p>
+  <p class="byline">글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a> · 2026-12-13 · v1.0</p>
+
+  <div class="first3" id="first3"><b>처음 오신 분께 — 이 페이지를 3줄로</b>
+    <dl>
+      <dt>무엇을</dt><dd>수학의 여덟 갈래가 각각 무엇을 묻는지 한 줄씩 보고, 갈래 사이를 잇는 공통 과목(다리)을 봅니다.</dd>
+      <dt>왜 중요한가</dt><dd>대부분의 연구는 두 갈래 이상에 걸쳐 있습니다. 갈래를 따로 외우기보다 어디서 이어지는지 알면 새 개념이 어디쯤 있는지 금방 찾습니다.</dd>
+      <dt>업무에서는</dt><dd>AI 모델 하나에도 대수(행렬), 해석학(미분), 확률·통계(불확실성), 최적화(학습)가 함께 들어 있습니다. 막힌 곳이 어느 갈래인지 알면 무엇을 복습할지 정할 수 있습니다.</dd>
+    </dl>
+    <p class="nocode">코드와 수식을 몰라도 됩니다. 지도의 점을 눌러 보고, 수식은 한 곳(③)에서 하루와 시아가 숫자로 한 번 풀어 봅니다. 중간에 멈춰도 괜찮아요.</p>
+    <details><summary>이 페이지의 약어·기호 풀이 (펼치기)</summary>
+      <p><b>MSC</b>(Mathematics Subject Classification) 수학 학술지가 논문을 분류할 때 쓰는 국제 분류표 · <b>RSA</b> 큰 소수 두 개의 곱을 쓰는 공개키 암호 · <b>x</b> 우리가 고르는 값 · <b>f(x)</b> x를 넣으면 나오는 값(여기서는 오차) · <b>기울기</b> x를 조금 늘릴 때 f(x)가 얼마나 변하는지</p>
+    </details>
+  </div>
+
+  <div class="kpis" aria-label="숫자 요약">
+    <div class="kpi g"><b>8갈래</b><span>원자료의 일곱 갈래 + 최적화<sup>①</sup></span></div>
+    <div class="kpi m"><b>16개</b><span>이 지도가 그린 갈래 사이의 다리<sup>①</sup></span></div>
+    <div class="kpi a"><b>63개</b><span>MSC2020의 최상위 분류 수<sup>②</sup></span></div>
+    <div class="kpi r"><b id="kpiLabs">—</b><span>지도에서 바로 가는 연구실 해설<sup>①</sup></span></div>
+  </div>
+  <p class="muted" style="font-size:13px">① 이 페이지가 정한 묶음과 연결입니다. 다른 묶음도 얼마든지 가능합니다. ② MSC2020 공식 안내(msc2020.org)의 수치입니다.</p>
+  <div data-dlg="hero"></div>
+</div></header>
+
+<main>
+<section class="sec" id="cast-sec" aria-labelledby="h-cast"><div class="wrap">
+  <h2 id="h-cast">등장인물과 이 페이지 사용법</h2>
+  <div class="cast" id="castgrid"></div>
+  <div class="secret"><button class="bt" id="secretbtn" type="button" aria-expanded="false">방청석 소개 보기 (X1·X2·X3)</button><div class="row" id="secretrow" hidden></div></div>
+  <div class="start"><b>읽는 법</b> 밑줄 친 낱말을 누르면 뜻이 나옵니다. ① 지도에서 갈래를 하나씩 눌러 보고, ② 다리를 고르고, ③ 최적화의 한 걸음을 직접 계산해 보세요. 그다음 AI 판단 코너와 대결로 확인합니다.</div>
+</div></section>
+
+<section class="sec" id="why" aria-labelledby="h-why"><div class="wrap">
+  <h2 id="h-why">왜 지도가 필요한가</h2>
+  <div class="steps">
+    <div class="step"><b>① 지금 어디에 있나</b>새 개념을 만났을 때, 그것이 어느 갈래의 이야기인지 알면 찾아볼 곳이 정해집니다.</div>
+    <div class="step"><b>② 갈래는 섞인다</b>리만 가설은 정수론이면서 복소해석입니다. 경계를 넘는 곳에서 큰 발견이 자주 나옵니다.</div>
+    <div class="step"><b>③ 빈 곳이 보인다</b>지도를 그려 보면 연구실이 아직 다루지 않은 갈래도 드러납니다. 지금은 기초·논리가 비어 있습니다.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="big" aria-labelledby="h-big"><div class="wrap">
+  <h2 id="h-big">큰 그림 — 네 걸음</h2>
+  <div class="flow4">
+    <div><b>1. 여덟 갈래</b>갈래마다 하나의 큰 질문을 묻는다</div>
+    <div><b>2. 다리</b>두 갈래가 함께 쓰는 공통 과목</div>
+    <div><b>3. 최적화</b>다섯 갈래를 빌려 "가장 좋은 것"을 찾는다</div>
+    <div><b>4. 판단</b>분류는 선택이다. 근거를 물어 확인한다</div>
+  </div>
+  <div class="fix" id="fix"><b>원자료와 다르게 쓴 곳</b>
+    <ol>
+      <li>원자료(matharium의 「A map of mathematics」)는 일곱 갈래를 원 모양으로 나누었습니다. 이 페이지는 <b>최적화</b>를 여덟 번째 갈래로 더했습니다. 최적화가 해석학·대수·확률에 흩어져 있으면 AI 학습의 중심인 이 분야가 지도에서 보이지 않기 때문입니다(③에서 자세히).</li>
+      <li>원자료는 갈래를 원 모양의 조각으로 나누어 그렸지만, 이 페이지는 <b>점과 선의 연결망</b>으로 다시 그렸습니다. 원자료의 문구 "경계는 열려 있고, 대부분의 연구는 적어도 두 갈래에 걸친다"를 그림으로 보이기 위해서입니다. 원자료의 그림은 쓰지 않았습니다.</li>
+      <li>원자료는 암호학을 이산수학 아래에 두었습니다. 이 페이지는 암호학을 <b>정수론과 이산수학 사이의 다리</b>로 놓았습니다. RSA 같은 암호는 소수의 성질(정수론)에 기대기 때문입니다.</li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- ① 여덟 갈래 -->
+<section class="sec" id="c1" aria-labelledby="h-c1"><div class="wrap">
+  <h2 id="h-c1"><span class="hex">1</span>여덟 갈래 — 갈래마다 하나의 큰 질문</h2>
+  <div class="tags"><span class="tag nn">방법: 갈래마다 대표 질문 하나</span><span class="tag fly">일상: 도서관 서가</span></div>
+  <p class="where">지금 위치: <b>① 여덟 갈래</b> → ② 다리 → ③ 최적화</p>
+  <div data-dlg="c1a"></div>
+  <div class="recap"><b>30초 복습 — 학교에서 이미 만난 갈래들</b> 중학교의 소인수분해는 정수론, 고등학교의 집합과 명제는 기초·논리, 미분과 적분은 해석학, 경우의 수는 이산수학, 확률과 통계는 그 이름 그대로 확률·통계입니다. 여러분은 이미 여덟 갈래 대부분을 조금씩 걸어 보셨습니다.</div>
+  <div class="pair">
+    <div><div class="tl">일상으로 치면</div>도서관 서가와 같습니다. 책은 한 서가에만 꽂히지만, 내용은 옆 서가와 이어집니다. 서가 번호는 책을 찾기 쉽게 하려고 사서가 정한 약속입니다.</div>
+    <div><div class="tr">AI 공부에서는</div>"역전파가 어렵다"면 해석학(연쇄 법칙)을, "임베딩이 어렵다"면 대수(벡터·행렬)와 기하(거리·각도)를 복습하면 됩니다. 막힌 곳의 갈래를 알면 복습할 곳이 정해집니다.</div>
+  </div>
+  <div data-dlg="c1"></div>
+  <div class="panel">
+    <div class="ptitle">점을 눌러 갈래 보기 — 선은 두 갈래가 함께 쓰는 과목입니다</div>
+    <div class="mapwrap">
+      <svg class="map" id="map1" viewBox="0 0 640 600" role="group" aria-label="수학 여덟 갈래 연결망. 점을 누르면 오른쪽에 설명이 나옵니다"></svg>
+      <div class="fam" id="fam1" aria-live="polite"></div>
+    </div>
+    <div class="insight" id="i1" aria-live="polite"></div>
+  </div>
+  <div class="explain"><h4>풀이</h4><ol>
+    <li>갈래마다 대표 질문이 하나씩 있습니다. 대수는 "계산 규칙만 남기면 무엇이 보이나?", 해석학은 "아주 조금 변할 때 무슨 일이 생기나?"를 묻습니다.</li>
+    <li>점에 이어진 선의 수는 그 갈래가 다른 갈래와 함께 쓰는 과목의 수입니다. 이 지도에서는 대수·이산수학·최적화가 각각 다섯 갈래와 이어집니다.</li>
+    <li>기초·논리는 선이 둘뿐이지만, 사실은 모든 갈래의 바닥에 깔린 언어입니다. 선의 수가 중요도를 뜻하지는 않습니다.</li></ol>
+    <p class="interp"><b>박사의 해석</b> 이 지도는 "수학은 정확히 여덟 개"라는 뜻이 아닙니다. 국제 분류표인 MSC는 63개로 나눕니다. 여덟 갈래는 처음 오신 분이 길을 잃지 않게 하려고 크게 묶은 약속입니다.</p>
+    <p class="lim"><b>이 단계의 한계</b> 갈래를 따로 보면 "그래서 리만 가설은 어디에 꽂히나?" 같은 질문에 답하기 어렵습니다. 두 갈래에 걸친 연구를 보아야 합니다. → ② 단계</p></div>
+  <div class="quiz" data-quiz="c1"></div>
+</div></section>
+
+<!-- ② 다리 -->
+<section class="sec" id="c2" aria-labelledby="h-c2"><div class="wrap">
+  <h2 id="h-c2"><span class="hex">2</span>다리 — 경계를 넘는 연구 세 가지</h2>
+  <div class="tags"><span class="tag nn">방법: 한 갈래의 도구로 다른 갈래의 문제 풀기</span><span class="tag fly">일상: 번역</span></div>
+  <p class="where">지금 위치: ① 여덟 갈래 → <b>② 다리</b> → ③ 최적화</p>
+  <div data-dlg="c2a"></div>
+  <div class="why2">
+    <div class="whyb"><h4>왜 다리를 놓나</h4>
+      <ol><li><b>문제 상황</b> 어떤 문제는 그 갈래의 도구만으로는 오랫동안 풀리지 않습니다.</li>
+        <li><b>한 갈래만 보면 막히는 곳</b> 소수가 어떻게 흩어지는지는 정수만 들여다봐서는 잘 보이지 않았습니다.</li>
+        <li><b>해법</b> 문제를 다른 갈래의 말로 옮기면, 그 갈래가 오래 다듬은 도구를 빌려 쓸 수 있습니다.</li></ol>
+      <p class="easy"><b>쉽게 말하면</b> 우리말로 안 풀리던 문장을 영어로 옮겨 보니 문법이 보이는 것과 같습니다.</p></div>
+    <div class="amath"><h4>낯선 이름이 어려운 분을 대신해 — 시아가 묻고 하루가 답합니다</h4>
+      <div class="ask"><img data-mood="sia_think" alt="" aria-hidden="true" style="border-color:var(--c-sia)"><p><b class="qa-who" style="color:var(--c-sia)">시아</b> "확인하고 싶습니다. 과목 이름이 두 갈래 이름을 붙여 만든 것 같은데, 읽는 규칙이 있나요?"</p></div>
+      <p style="margin:0 0 6px"><b style="color:var(--c-asst)">하루의 답</b> 응, 대개 <b>앞말이 도구, 뒷말이 대상</b>이야.</p>
+      <span class="sch">학교 수학으로 보면: 소인수분해 · 함수의 그래프 · 확률</span>
+      <table><tr><td>대수적 위상수학</td><td>대수(군)라는 도구로 위상(도형의 구멍)을 센다</td></tr>
+        <tr><td>해석적 정수론</td><td>해석(복소함수)이라는 도구로 정수론(소수)을 본다</td></tr>
+        <tr><td>측도론적 확률</td><td>측도(넓이를 재는 방법)라는 도구로 확률을 엄밀히 정의한다</td></tr></table>
+      <p class="try"><b>숫자로 한 번 해 보기</b> 1부터 100까지 소수는 25개, 1000까지는 168개입니다. 비율로는 25%에서 16.8%로 줄어듭니다. "얼마나 빨리 줄어드나"를 정확히 묻는 순간, 정수론의 질문이 해석학의 질문이 됩니다.</p>
+      <div class="ask"><img data-mood="sia_smile" alt="" aria-hidden="true" style="border-color:var(--c-sia)"><p><b class="qa-who" style="color:var(--c-sia)">시아</b> 정리했습니다. 이름의 앞말을 보면 어느 갈래의 도구를 빌렸는지 알 수 있네요.</p></div></div>
+  </div>
+  <div data-dlg="c2"></div>
+  <div class="panel">
+    <div class="ptitle">다리를 골라 지도에서 보기</div>
+    <div class="chips" id="b2"></div>
+    <div class="mapwrap">
+      <svg class="map" id="map2" viewBox="0 0 640 600" role="group" aria-label="고른 다리가 강조된 수학 연결망"></svg>
+      <div class="fam" id="br2" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="explain"><h4>풀이</h4><ol>
+    <li><b>대수적 위상수학</b>: 도넛과 찻잔은 구멍이 하나라 위상수학에서는 같은 모양입니다. 구멍의 수를 "군"이라는 대수 구조로 세면 모양을 숫자처럼 비교할 수 있습니다.</li>
+    <li><b>해석적 정수론</b>: 소수가 얼마나 드물어지는지를 복소함수(제타 함수)로 연구합니다. 리만 가설은 이 다리 위에 놓인 문제입니다.</li>
+    <li><b>측도론적 확률</b>: "확률 = 넓이"라는 생각을 엄밀하게 만든 것입니다. 오늘날 확률론은 공식적으로 이 다리 위에 세워져 있습니다.</li></ol>
+    <p class="interp"><b>박사의 해석</b> 업무에서도 같은 일이 생깁니다. 재고 문제가 안 풀리면 그래프(이산수학)로 그려 보고, 품질 문제가 안 풀리면 분포(확률·통계)로 바꿔 봅니다. 문제를 다른 갈래의 말로 옮기는 것도 하나의 기술입니다.</p>
+    <p class="lim"><b>이 단계의 한계</b> 원자료의 일곱 갈래에는 AI 학습의 중심인 "가장 좋은 값 찾기"가 따로 없습니다. 여러 갈래에 흩어져 보이지 않습니다. → ③ 단계</p></div>
+  <div class="quiz" data-quiz="c2"></div>
+</div></section>
+
+<!-- ③ 최적화 -->
+<section class="sec" id="c3" aria-labelledby="h-c3"><div class="wrap">
+  <h2 id="h-c3"><span class="hex">3</span>여덟 번째 갈래 — 최적화</h2>
+  <div class="tags"><span class="tag nn">방법: 기울기를 보고 한 걸음씩</span><span class="tag fly">일상: 안개 낀 산에서 내려오기</span></div>
+  <p class="where">지금 위치: ① 여덟 갈래 → ② 다리 → <b>③ 최적화</b></p>
+  <div data-dlg="c3a"></div>
+  <div class="recap"><b>30초 복습 — 기울기</b> 그래프 위 한 점에서 x를 조금 늘릴 때 높이가 얼마나 바뀌는지가 기울기입니다. 기울기가 음수면 오른쪽으로 갈수록 내려가고, 양수면 올라갑니다. 기울기가 0인 곳이 골짜기 바닥(또는 꼭대기)입니다.</div>
+  <div class="why2">
+    <div class="whyb"><h4>왜 최적화를 따로 세우나</h4>
+      <ol><li><b>문제 상황</b> AI 모델 학습은 "오차가 가장 작은 가중치"를 찾는 일입니다. 공장의 비용 최소화, 배송 경로 짜기도 같은 질문입니다.</li>
+        <li><b>일곱 갈래로만 보면 막히는 곳</b> 미분은 해석학, 선형계획법은 대수, 확률적 경사하강은 확률에 흩어져, "가장 좋은 것 찾기"라는 공통 질문이 보이지 않습니다.</li>
+        <li><b>해법</b> 최적화를 여덟 번째 갈래로 세우고, 다섯 갈래로 다리를 놓습니다. MSC에도 최적화를 다루는 분류(49번 변분법·최적 제어, 90번 운영과학·수리계획)가 따로 있습니다.</li></ol>
+      <p class="easy"><b>쉽게 말하면</b> 안개 낀 산에서 발밑의 경사만 보고 한 걸음씩 내려가는 것입니다. 경사를 재는 법은 해석학에서, 내려가는 전략은 최적화에서 배웁니다.</p></div>
+    <div class="amath"><h4>수식이 어려운 분을 대신해 — 시아가 묻고 하루가 답합니다</h4>
+      <div class="ask"><img data-mood="sia_think" alt="" aria-hidden="true" style="border-color:var(--c-sia)"><p><b class="qa-who" style="color:var(--c-sia)">시아</b> "x 새 값 = x − 0.25 × 기울기, 이 식에서 왜 빼나요?"</p></div>
+      <p style="margin:0 0 6px"><b style="color:var(--c-asst)">하루의 답</b> 기울기는 "올라가는 쪽"을 가리켜. 우리는 내려가고 싶으니까 반대쪽, 그래서 빼는 거야.</p>
+      <span class="sch">학교 수학으로 보면: 이차함수의 최솟값 · 미분(접선의 기울기)</span>
+      <table><tr><td>f(x) = (x − 3)² + 1</td><td>오차. x = 3일 때 가장 작은 값 1</td></tr>
+        <tr><td>기울기 = 2(x − 3)</td><td>f를 미분한 값. 지금 자리의 경사</td></tr>
+        <tr><td>0.25</td><td>보폭(학습률). 한 번에 얼마나 크게 움직일지</td></tr>
+        <tr><td>x − 0.25 × 기울기</td><td>경사의 반대쪽으로 한 걸음</td></tr></table>
+      <p class="try"><b>숫자로 한 번 해 보기</b> x = 0에서 출발: 오차 f = 9 + 1 = <b>10</b>, 기울기 = 2 × (0 − 3) = −6. 새 x = 0 − 0.25 × (−6) = <b>1.5</b>, 오차 = 2.25 + 1 = <b>3.25</b>. 한 번 더: 기울기 = −3, 새 x = 1.5 + 0.75 = <b>2.25</b>, 오차 = 0.5625 + 1 = <b>1.5625</b>. 바닥 x = 3(오차 1)에 다가갑니다.</p>
+      <div class="ask"><img data-mood="sia_smile" alt="" aria-hidden="true" style="border-color:var(--c-sia)"><p><b class="qa-who" style="color:var(--c-sia)">시아</b> 정리했습니다. 기울기를 재는 건 해석학, 어떻게 걸을지 정하는 건 최적화네요.</p></div></div>
+  </div>
+  <div class="pair">
+    <div><div class="tl">일상으로 치면</div>샤워 온도 맞추기와 같습니다. 너무 차가우면 손잡이를 조금 돌리고, 확 돌리면 너무 뜨거워져 다시 돌아옵니다. 돌리는 크기가 보폭입니다.</div>
+    <div><div class="tr">AI 학습에서는</div>가중치가 수백만 개여도 하는 일은 같습니다. 오차의 기울기를 재고, 반대쪽으로 조금 움직이기를 수없이 되풀이합니다.</div>
+  </div>
+  <div data-dlg="c3"></div>
+  <div class="panel">
+    <div class="ptitle">보폭을 바꿔 한 걸음씩 내려가 보기</div>
+    <div class="cwrap"><canvas id="cv3" aria-label="오차 곡선 위에서 한 걸음씩 움직이는 점"></canvas></div>
+    <div class="ctrl"><div class="group"><label class="glabel" for="r3a">보폭(학습률)</label><input type="range" id="r3a" min="0.05" max="1.1" step="0.05" value="0.25"><span class="val" id="v3a">0.25</span></div>
+      <div class="group"><button class="bt primary" id="b3s" type="button">한 걸음</button><button class="bt" id="b3r" type="button">처음으로</button></div></div>
+    <div class="minis"><div class="mini m"><span>걸음 수</span><b id="m3a">0</b></div><div class="mini g"><span>지금 x</span><b id="m3b">0</b></div><div class="mini a"><span>지금 오차 f(x)</span><b id="m3c">10</b></div></div>
+    <div class="eq stepbox" id="eq3"></div>
+    <div class="insight" id="i3" aria-live="polite"></div>
+  </div>
+  <div class="explain"><h4>풀이</h4><ol>
+    <li>보폭 0.25면 걸을 때마다 바닥까지 남은 거리가 절반으로 줄어듭니다(3 → 1.5 → 0.75 …).</li>
+    <li>보폭 1.0이면 0 → 6 → 0 → 6으로 바닥을 사이에 두고 왔다 갔다만 합니다.</li>
+    <li>보폭이 1.0보다 크면 걸을수록 바닥에서 멀어집니다. 이 곡선에서는 보폭이 1보다 작아야 바닥에 다가갑니다.</li></ol>
+    <p class="interp"><b>박사의 해석</b> 이 작은 계산 하나에 해석학(기울기), 대수(식 정리), 최적화(보폭 정하기)가 함께 들어 있습니다. 실제 AI는 데이터 일부로 기울기를 어림하므로 확률·통계도 들어옵니다. 여덟 번째 갈래가 다섯 갈래와 이어지는 까닭입니다.</p>
+    <p class="lim"><b>이 단계의 한계</b> 여기서는 단순하게 봤어요. 골짜기가 하나뿐인 곡선이라 바닥이 하나입니다. 실제 모델의 오차 지형에는 골짜기가 여럿이고 안장점도 있습니다. 더 깊은 이야기는 「좌표축 위의 그릇」과 「최적화 연습실」에서 이어집니다.</p></div>
+  <div class="quiz" data-quiz="c3"></div>
+</div></section>
+
+<!-- AI 판단 코너 -->
+<section class="sec" id="aic" aria-labelledby="h-aic"><div class="wrap">
+  <div class="aic">
+  <h3 id="h-aic">AI 판단 코너 — AI가 정리해 준 "수학의 분류", 그대로 믿어도 될까?</h3>
+  <p>AI는 그럴듯한 정리를 1초 만에 써 줍니다. 우리에게 필요한 힘은 그 정리를 <b>읽고 확인하는 힘</b>입니다. 아래는 AI 도우미에게 "수학의 분야를 정리해 줘"라고 했을 때 나올 법한 답입니다(설명용으로 만든 예시).</p>
+  <div class="aiout"><small>AI 도우미의 답 (예시)</small>"수학은 정확히 <b>일곱 분야</b>로 나뉘며, 국제 학술지 분류(MSC)도 일곱 개의 최상위 분류를 씁니다. 최적화는 수학이 아니라 공학이므로 분류에 넣지 않습니다. 또 암호학은 이산수학이므로 <b>정수론을 몰라도</b> 됩니다."</div>
+  <div data-dlg="aic"></div>
+  <ol>
+    <li><b>숫자가 맞는가?</b> MSC2020의 최상위 분류는 몇 개일까요?
+      <div class="chk" data-aic="0"><button class="bt" type="button" data-v="0">7개</button><button class="bt" type="button" data-v="1">63개</button></div><span class="fb" aria-live="polite"></span></li>
+    <li><b>근거가 있는가?</b> "최적화는 수학이 아니다"라는 말은?
+      <div class="chk" data-aic="1"><button class="bt" type="button" data-v="0">맞다. 공장에서 쓰니까 공학이다</button><button class="bt" type="button" data-v="1">틀리다. MSC에 최적화를 다루는 분류(49번·90번)가 있다</button></div><span class="fb" aria-live="polite"></span></li>
+    <li><b>결론이 따라 나오는가?</b> "암호학은 이산수학이니 정수론을 몰라도 된다"는?
+      <div class="chk" data-aic="2"><button class="bt" type="button" data-v="0">맞다. 분류가 이산수학이니까</button><button class="bt" type="button" data-v="1">틀리다. 분류가 어디든, RSA는 소수의 성질(정수론)을 쓴다</button></div><span class="fb" aria-live="polite"></span></li>
+  </ol>
+  <p class="interp"><b>박사의 정리</b> 분류표는 사람이 정한 약속이라 "정확히 몇 개"라는 말부터 의심해 보세요. AI의 정리를 받으면 세 가지를 물어봅니다. ① 숫자의 출처는 어디인가 ② 근거가 있는 주장인가 ③ "어느 서가에 꽂혔나"에서 "무엇을 알아야 하나"로 결론이 정말 이어지는가.</p>
+  </div>
+</div></section>
+
+<!-- 대결 -->
+<section class="sec" id="duel" aria-labelledby="h-duel"><div class="wrap">
+  <h2 id="h-duel">대결 — 연구 카드 다섯 장은 몇 갈래에 걸칠까?</h2>
+  <p class="lead">인턴 모아가 연구 카드 다섯 장을 내밉니다. 주판봇은 "연구는 목차 한 곳에 속하니 카드마다 <b>한 갈래</b>"라고 하고, 초파리 연구원은 "카드마다 <b>두 갈래 이상</b>"이라고 합니다. 카드마다 쓰인 갈래를 세어 맞힌 쪽이 1점을 얻습니다. 심판은 인턴 시아입니다.</p>
+  <div class="cards5" id="cards5"></div>
+  <div class="duel">
+    <div class="side l"><div class="head"><img id="d-fly" data-mood="fly_magnify" alt="" aria-hidden="true"><div><b style="color:var(--c-fly)">초파리 연구원</b><br><span class="muted">"쓰인 도구를 세어 봐. 하나로 끝나는 카드는 없어."</span></div></div></div>
+    <div class="vs">VS</div>
+    <div class="side r"><div class="head"><img id="d-robo" data-mood="robo_coin" alt="" aria-hidden="true"><div><b style="color:var(--c-robo)">주판봇</b><br><span class="muted">"목차에 한 번만 나오잖아. 카드마다 한 갈래, 5점 확정!"</span></div></div></div>
+  </div>
+  <div class="panel">
+    <div class="ctrl"><div class="group"><span class="glabel">먼저 맞혀 보기</span><button class="bt" data-pred="fly" type="button" aria-pressed="false">초파리가 이길 것 같다</button><button class="bt" data-pred="robo" type="button" aria-pressed="false">주판봇이 이길 것 같다</button></div>
+      <div class="group"><button class="bt primary" data-go type="button">결과 보기</button><button class="bt" data-close type="button" hidden>다시 닫기</button></div></div>
+    <div class="duel-res" hidden>
+      <div class="tblwrap"><table class="cmp"><thead><tr><th>연구 카드</th><th>쓰인 갈래</th><th>갈래 수</th><th>맞힌 쪽</th></tr></thead><tbody id="d-tbl"></tbody></table></div>
+      <div class="resbars"><div class="resbar"><span style="color:var(--c-fly)">초파리 · 두 갈래 이상</span><div class="bar"><i id="d-bf" style="background:var(--c-fly)"></i></div><b id="d-vf">—</b></div>
+        <div class="resbar"><span style="color:var(--c-robo)">주판봇 · 한 갈래</span><div class="bar"><i id="d-br" style="background:var(--c-robo)"></i></div><b id="d-vr">—</b></div></div>
+      <div id="d-say"></div>
+      <div class="score"><span id="d-score"></span><span id="d-pred"></span></div>
+    </div>
+  </div>
+  <p class="muted" style="font-size:13px">카드 다섯 장은 이 연구실 해설에서 다룬 주제 가운데 골랐습니다. 한 갈래 안에서 끝나는 연구도 물론 있습니다.</p>
+  <div class="quiz" data-quiz="duel"></div>
+</div></section>
+
+<!-- 정리 -->
+<section class="sec" id="sum" aria-labelledby="h-sum"><div class="wrap">
+  <h2 id="h-sum">정리 — 여덟 갈래 한눈에</h2>
+  <div class="tblwrap"><table class="cmp"><thead><tr><th>갈래</th><th>대표 질문</th><th>학교에서 만난 곳</th><th>이어진 갈래 수</th><th>연구실 해설</th></tr></thead><tbody id="sumtbl"></tbody></table></div>
+  <h3>용어 대응 카드</h3>
+  <div class="gloss">
+    <div><b>갈래</b> = 이 페이지가 크게 묶은 수학의 분야. 여기서는 여덟 개.</div>
+    <div><b>다리</b> = 두 갈래가 함께 쓰는 과목. 지도의 선 하나.</div>
+    <div><b>MSC</b> = 수학 논문 국제 분류표. 2020년판의 최상위 분류는 63개.</div>
+    <div><b>최적화</b> = 정해진 조건 안에서 가장 좋은(가장 작거나 큰) 값을 찾는 분야.</div>
+    <div><b>기울기</b> = 값을 조금 바꿀 때 결과가 얼마나 변하는지.</div>
+    <div><b>보폭(학습률)</b> = 기울기 반대쪽으로 한 번에 움직이는 크기.</div>
+  </div>
+  <h3>비유의 한계</h3>
+  <ul>
+    <li>도서관 서가 비유는 "책은 한 곳에 꽂히지만 내용은 이어진다"는 점만 같습니다. 실제 논문은 MSC 분류를 여러 개 함께 답니다.</li>
+    <li>안개 낀 산 비유는 골짜기가 하나인 곡선에 맞습니다. 실제 AI의 오차 지형은 훨씬 울퉁불퉁합니다.</li>
+    <li>여덟 갈래와 열여섯 다리는 이 페이지가 고른 묶음입니다. 응용수학, 수리물리, 수치해석처럼 이 지도에 따로 그리지 않은 분야도 많습니다.</li>
+  </ul>
+  <h3>다음에 채울 빈 곳</h3>
+  <p>지도를 그려 보니 <b>기초·논리</b> 갈래에 이어진 연구실 해설이 아직 없습니다. 집합·명제·증명은 모든 갈래의 바닥에 깔린 언어라, 다음 해설의 후보로 남겨 둡니다.</p>
+</div></section>
+
+<section class="sec" id="outro" aria-labelledby="h-outro"><div class="wrap">
+  <h2 id="h-outro">아웃트로</h2>
+  <div data-dlg="outro"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <h3>출처</h3>
+  <table><thead><tr><th>#</th><th>자료</th><th>이 페이지에서 쓴 곳</th></tr></thead><tbody>
+    <tr><td>[1]</td><td>matharium, 인포그래픽 「A map of mathematics — Seven families and the subjects inside them」 (사용자 제공 이미지, 원 게시물 주소·게시일 미확인)</td><td>일곱 갈래와 갈래별 과목 목록, "경계는 열려 있고 대부분의 연구는 적어도 두 갈래에 걸친다"는 문구. 원자료의 그림은 쓰지 않았고 지도는 새로 그림</td></tr>
+    <tr><td>[2]</td><td>MSC2020 — Mathematics Subject Classification 2020, <a href="https://msc2020.org/">msc2020.org</a> (zbMATH Open·Mathematical Reviews)</td><td>최상위 분류 63개, 49번(변분법·최적 제어·최적화)·90번(운영과학·수리계획) 분류</td></tr>
+  </tbody></table>
+  <h3>이 페이지가 정한 것</h3>
+  <ul><li>최적화를 여덟 번째 갈래로 더한 것, 열여섯 개의 다리와 그 이름, 암호학의 위치는 이 페이지가 고른 묶음입니다.</li>
+    <li>③의 오차 곡선 f(x) = (x − 3)² + 1과 보폭 값은 설명용 예시이며, 걸음마다의 값은 페이지가 직접 계산합니다(검산 코드: code/check_numbers.py).</li>
+    <li>소수 개수(100까지 25개, 1000까지 168개)는 검산 코드로 다시 셌습니다.</li>
+    <li>표지는 지도를 코드로 그린 임시 그림입니다. 픽셀아트 표지는 COVER_PROMPTS_math_map_lab.md의 지시문으로 받아 바꿀 예정입니다.</li></ul>
+  <p>캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다.</p>
+  <p>글 · 안상선 (<a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a>) · (주)M-Robo 대표</p>
+</div></footer>
+
+<script>
+/*@@SPRITES@@*/
+/*@@COMMON@@*/
+(function(){
+'use strict';
+var $=U.$,fmt=U.fmt,cssv=U.cssv;
+function V(cv,draw){var o={dirty:true};U.reg(cv,function(dt){if(o.dirty||dt===0){draw();o.dirty=false;}});return o;}
+var G='https://adminmrobo.github.io/';
+
+/* ── 갈래 ── */
+var F=[
+ {id:'logic',ko:'기초·논리',en:'Foundations & logic',col:'#6b6b2f',q:'증명이란 무엇이고, 무엇에서 출발하나?',subs:'집합론 · 논리 · 증명론 · 모형이론',school:'집합, 명제와 조건',ai:'규칙 기반 추론, 프로그램이 옳은지 검증하기',labs:[]},
+ {id:'alg',ko:'대수',en:'Algebra',col:'#2f5f9e',q:'계산 규칙만 남기면 무엇이 보이나?',subs:'군 · 환 · 체 · 선형대수',school:'다항식, 방정식, 행렬',ai:'신경망 한 층 = 행렬 곱, 임베딩 벡터',labs:[['큐브 교실 (군)','ai_cube_lab/'],['인공지능을 위한 수학 기초','math_for_ai_lab/'],['수리 도감','math_basic_for_ai_dictionary/'],['벡터 분석 랩','vector_analysis_lab/'],['벡터 DB 연구실','vector_db_lab/']]},
+ {id:'num',ko:'정수론',en:'Number theory',col:'#a33d6b',q:'소수는 어떻게 흩어져 있나?',subs:'소수 · 디오판토스 방정식 · 해석적 정수론',school:'약수와 배수, 소인수분해',ai:'RSA 같은 공개키 암호와 보안',labs:[['하루의 첫 브리핑 — 리만 가설','riemann_hypothesis_lab/'],['초파리의 세 전선 — 리만 가설 3부','riemann_frontiers_lab/']]},
+ {id:'geo',ko:'기하·위상',en:'Geometry & topology',col:'#3b7a3b',q:'모양과 거리, 늘여도 안 변하는 것은?',subs:'유클리드 기하 · 미분기하 · 다양체 · 위상수학',school:'좌표평면, 도형의 닮음, 피타고라스 정리',ai:'임베딩 공간의 거리·각도, 굽은 공간 학습',labs:[['좌표계로 본 매핑','hello_space_lab/'],['유클리드 공간','euclidean_space_lab/'],['힐베르트 공간','hilbert_space_lab/'],['민코프스키 시공간','minkowski_space_lab/'],['공간 속 거리','Distance-metrics-tutorial/'],['위상수학 교실','topology_ai_lab/'],['이산위상 연구실','discrete_topology_lab/'],['굽은 지구 구조 작전','curved_space_lab/'],['구슬 행성 술래잡기','sphere_tag_lab/'],['초파리 추적 대작전 (공변미분)','covariant_chase_lab/']]},
+ {id:'ana',ko:'해석학',en:'Analysis',col:'#b2492c',q:'아주 조금 변할 때 무슨 일이 생기나?',subs:'미적분 · 실해석 · 복소해석 · 함수해석 · 미분방정식',school:'극한, 미분, 적분, 수열의 합',ai:'기울기 계산과 역전파(연쇄 법칙)',labs:[['로피탈 교실','adminmrobo-lhopital_lab/'],['∇ 특별편','vector_calculus_lab/'],['같은 ∇, 다른 현장','nabla_field_lab/'],['하이퍼 파라미터 안전 점검 (스토크스)','stokes_theorem_lab/'],['그릴 수 있는 등비급수','polygon_series_lab/']]},
+ {id:'dis',ko:'이산수학',en:'Discrete mathematics',col:'#1f6f8b',q:'하나씩 셀 수 있는 것들의 구조는?',subs:'조합론 · 그래프 이론 · 알고리즘 · 암호학',school:'경우의 수, 순열과 조합',ai:'추천 관계망, 그래프 신경망, 탐색',labs:[['그래프 이론 연구실','graph_theory_lab/']]},
+ {id:'prob',ko:'확률·통계',en:'Probability & statistics',col:'#1f8a8a',q:'불확실한 것을 숫자로 말하려면?',subs:'확률 · 확률과정 · 통계',school:'확률, 통계(확률과 통계)',ai:'"도미일 확률 87%", 다음 단어 확률',note:'이 갈래의 해설은 대부분 랙 07(통계·데이터 기초)에 있습니다.',labs:[['확률분포 딕셔너리','probability_distribution_dictionary/'],['베이지안 통계학','bayesian-statistics-for-data-scientists/'],['확률해석 교실','Stochastic_labs/'],['p-value 한 번에','what_is_p_value_lab/'],['우연의 과학 통계학','statistics_note/']]},
+ {id:'opt',ko:'최적화',en:'Optimization',col:'#a35c00',isNew:true,q:'조건 안에서 가장 좋은 것을 어떻게 찾나?',subs:'볼록 최적화 · 선형계획법 · 확률적 최적화 · 조합 최적화 · 변분법',school:'이차함수의 최댓값·최솟값, 미분과 극값',ai:'모델 학습 = 오차가 가장 작은 가중치 찾기',labs:[['좌표축 위의 그릇 (최적화 첫걸음 포함)','optimization_3d_map/'],['최적화 연습실','optimization_test_lab/'],['좌표로 본 라그랑주 승수','lagrange_multiplier_lab/'],['두 장의 지도 — 라그랑지안 vs 해밀토니안','lagrangian_hamiltonian_lab/']]}
+];
+var FI={};F.forEach(function(f,i){FI[f.id]=i;});
+/* ── 다리 ── */
+var E=[
+ ['logic','alg','모형이론','논리식으로 대수 구조를 연구한다'],
+ ['logic','dis','계산 이론','알고리즘으로 풀 수 있는 것과 없는 것을 가른다'],
+ ['alg','num','대수적 정수론','정수를 넓힌 수 체계에서 소인수분해를 본다'],
+ ['alg','geo','대수적 위상수학','도형의 구멍을 군으로 센다. 대수기하학도 이 사이에 있다'],
+ ['alg','dis','부호 이론','유한한 수 체계로 전송 오류를 고치는 부호를 만든다'],
+ ['num','ana','해석적 정수론','소수의 분포를 복소함수로 본다. 리만 가설이 여기 있다'],
+ ['num','dis','암호학','소수의 성질을 알고리즘으로 바꿔 비밀을 지킨다'],
+ ['geo','ana','미분기하학','굽은 면 위에서 미적분을 한다'],
+ ['geo','prob','위상적 데이터 분석','데이터 점구름의 모양(구멍·고리)을 읽는다'],
+ ['ana','prob','측도론','확률을 넓이처럼 엄밀하게 정의한다'],
+ ['dis','prob','확률적 알고리즘·랜덤 그래프','무작위를 써서 더 빨리 풀거나, 무작위 관계망을 연구한다'],
+ ['opt','ana','경사하강법','미분으로 내려갈 방향을 찾는다'],
+ ['opt','alg','선형계획법','선형대수로 여러 제약을 한꺼번에 푼다'],
+ ['opt','prob','확률적 경사하강','데이터 일부로 기울기를 어림해 빨리 배운다'],
+ ['opt','dis','조합 최적화','경우의 수 가운데 최선의 경로·배치를 고른다'],
+ ['opt','geo','볼록 기하','그릇처럼 볼록한 곳에서는 바닥이 하나뿐이다']
+];
+var DEG={};F.forEach(function(f){DEG[f.id]=0;});E.forEach(function(e){DEG[e[0]]++;DEG[e[1]]++;});
+var NLAB=F.reduce(function(s,f){return s+f.labs.length;},0);
+$('#kpiLabs').textContent=NLAB+'편';
+
+/* ── 지도 그리기 ── */
+var NS='http://www.w3.org/2000/svg';
+function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+function pos(i,cx,cy,R){var a=-Math.PI/2+2*Math.PI*i/F.length;return [cx+R*Math.cos(a),cy+R*Math.sin(a)];}
+function drawMap(svg,o){
+  o=o||{};while(svg.firstChild)svg.removeChild(svg.firstChild);
+  var W=o.w||640,H=o.h||600,cx=o.cx||W/2,cy=o.cy||H/2,R=o.R||Math.min(W,H)*0.36,r=o.r||52,fs=o.fs||19;
+  var P=F.map(function(f,i){return pos(i,cx,cy,R);});
+  el('circle',{cx:cx,cy:cy,r:o.hubR||46,fill:'#faf9fd',stroke:'#d9d4ea','stroke-width':1.5},svg);
+  var ht=el('text',{x:cx,y:cy+6,'text-anchor':'middle','font-size':o.hubFs||17,'font-weight':700,fill:'#3a3550'},svg);ht.textContent='수학';
+  E.forEach(function(e,k){var a=P[FI[e[0]]],b=P[FI[e[1]]];
+    var on=(o.sel&&(e[0]===o.sel||e[1]===o.sel))||o.edge===k;var dim=(o.sel||o.edge!=null)&&!on;
+    var mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,bx=cx+(mx-cx)*0.82,by=cy+(my-cy)*0.82;
+    el('path',{d:'M'+a[0]+' '+a[1]+' Q'+bx+' '+by+' '+b[0]+' '+b[1],fill:'none',stroke:on?(o.edge===k?'#a35c00':'#5b4a9e'):'#b9b3cc','stroke-width':on?(o.edge===k?5:3.2):1.6,'stroke-opacity':dim?0.28:0.9,'stroke-dasharray':(e[0]==='opt'||e[1]==='opt')&&!on?'6 5':'none'},svg);
+    if(o.edge===k){var t=el('text',{x:bx,y:by-8,'text-anchor':'middle','font-size':fs,'font-weight':700,fill:'#a35c00',stroke:'#fff','stroke-width':5,'paint-order':'stroke'},svg);t.textContent=e[2];}
+  });
+  F.forEach(function(f,i){var p=P[i],g=el('g',{'class':'nd',tabindex:o.static?-1:0,role:o.static?'presentation':'button','aria-label':f.ko+(f.isNew?' (새로 더한 갈래)':'')+', 이어진 갈래 '+DEG[f.id]+'개','data-id':f.id},svg);
+    var on=o.sel===f.id||(o.edge!=null&&(E[o.edge][0]===f.id||E[o.edge][1]===f.id));var dim=(o.sel||o.edge!=null)&&!on&&!(o.sel&&E.some(function(e){return (e[0]===o.sel&&e[1]===f.id)||(e[1]===o.sel&&e[0]===f.id);}));
+    el('circle',{cx:p[0],cy:p[1],r:r,fill:on?f.col:'#fff',stroke:f.col,'stroke-width':on?4:3,'stroke-dasharray':f.isNew&&!on?'7 4':'none',opacity:dim?0.45:1},g);
+    var lines=f.ko.length>4?[f.ko.slice(0,f.ko.indexOf('·')+1)||f.ko,f.ko.slice(f.ko.indexOf('·')+1)]:[f.ko];
+    if(f.ko==='확률·통계'||f.ko==='기초·논리'||f.ko==='기하·위상')lines=[f.ko.split('·')[0]+'·',f.ko.split('·')[1]];
+    if(f.ko==='이산수학')lines=['이산','수학'];
+    lines.forEach(function(L,j){var t=el('text',{x:p[0],y:p[1]+(lines.length===1?fs*0.36:(j?fs*0.95:-fs*0.25)),'text-anchor':'middle','font-size':fs,'font-weight':700,fill:on?'#fff':'#26222f',opacity:dim?0.5:1},g);t.textContent=L;});
+    if(f.isNew&&!o.static){var b=el('text',{x:p[0],y:p[1]+r+20,'text-anchor':'middle','font-size':15,'font-weight':700,fill:'#a35c00'},g);b.textContent='8번째 · 새로 더함';}
+    if(!o.static&&o.onPick){g.addEventListener('click',function(){o.onPick(f.id);});g.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();o.onPick(f.id);}});}
+  });
+}
+
+/* ── 표지 ── */
+drawMap($('#coverMap'),{w:1600,h:900,cx:1150,cy:440,R:320,r:68,fs:24,hubR:64,hubFs:26,static:true});
+
+/* ── ① 여덟 갈래 ── */
+var sel1='opt';
+function famHtml(f){
+  var nb=E.filter(function(e){return e[0]===f.id||e[1]===f.id;}).map(function(e){var o=e[0]===f.id?e[1]:e[0];return '<b>'+F[FI[o]].ko+'</b>('+e[2]+')';});
+  return '<h3 style="color:'+f.col+'">'+f.ko+'<span class="en">'+f.en+'</span>'+(f.isNew?'<span class="badge8">8번째 · 이 페이지가 더함</span>':'')+'</h3>'+
+   '<dl><dt>대표 질문</dt><dd>"'+f.q+'"</dd><dt>안의 과목</dt><dd>'+f.subs+'</dd><dt>학교에서</dt><dd>'+f.school+'</dd><dt>AI에서</dt><dd>'+f.ai+'</dd></dl>'+
+   '<p class="nb">이어진 갈래 '+nb.length+'개: '+nb.join(', ')+'</p>'+
+   (f.labs.length?'<ul class="labs">'+f.labs.map(function(l){return '<li><a href="'+G+l[1]+'" target="_blank" rel="noopener">'+l[0]+' ↗</a></li>';}).join('')+'</ul>'+(f.note?'<p class="nb" style="margin-top:6px">'+f.note+'</p>':'')
+     :'<p class="empty"><b>아직 연구실 해설이 없는 갈래입니다.</b> 다음 해설의 후보로 남겨 둡니다.</p>');}
+function up1(id){sel1=id;var f=F[FI[id]];drawMap($('#map1'),{sel:id,onPick:up1});$('#fam1').innerHTML=famHtml(f);
+  U.ins($('#i1'),[[f.labs.length?'g':'a',f.labs.length?f.ko+' 갈래에서 바로 가는 연구실 해설이 '+f.labs.length+'편 있습니다.':f.ko+' 갈래는 아직 비어 있습니다. 지도를 그려야 보이는 빈 곳입니다.'],['m','이 지도에서 '+f.ko+'은(는) 다른 갈래 '+DEG[id]+'개와 이어집니다. 굵게 바뀐 선을 따라가 보세요.']]);}
+up1('opt');
+
+/* ── ② 다리 ── */
+var BR=[3,5,9];var b2=0;
+function up2(k){b2=k;var e=E[BR[k]];drawMap($('#map2'),{edge:BR[k],onPick:function(id){up1(id);location.hash='#c1';}});
+  var desc=[
+   '도넛과 찻잔은 늘이고 구부리면 서로 바뀌므로 위상수학에서는 같은 모양입니다. 구멍의 수를 "군"이라는 대수 구조로 세면, 모양이 같은지 다른지를 계산으로 가릴 수 있습니다.',
+   '소수는 뒤로 갈수록 드물어집니다(100까지 25개, 1000까지 168개). 얼마나 빨리 드물어지는지를 복소함수인 제타 함수로 연구합니다. 리만 가설은 이 다리 위에 놓인 문제입니다.',
+   '"과녁의 어느 곳에 맞을 확률 = 그곳의 넓이 ÷ 전체 넓이"라는 생각을 엄밀히 만든 것이 측도론입니다. 오늘날의 확률론은 공식적으로 측도론 위에 세워져 있습니다.'][k];
+  var lab=[['위상수학 교실','topology_ai_lab/'],['하루의 첫 브리핑 — 리만 가설','riemann_hypothesis_lab/'],['확률해석 교실','Stochastic_labs/']][k];
+  $('#br2').innerHTML='<h3>'+e[2]+'</h3><p class="nb">'+F[FI[e[0]]].ko+' ↔ '+F[FI[e[1]]].ko+'</p><p>'+desc+'</p><p class="nb">한 줄로: '+e[3]+'.</p><ul class="labs"><li><a href="'+G+lab[1]+'" target="_blank" rel="noopener">이어 읽기: '+lab[0]+' ↗</a></li></ul>';}
+U.btns($('#b2'),[['0','대수적 위상수학'],['1','해석적 정수론'],['2','측도론적 확률']],'0',function(v){up2(+v);});up2(0);
+
+/* ── ③ 최적화 한 걸음 ── */
+var f3=function(x){return (x-3)*(x-3)+1;},g3=function(x){return 2*(x-3);};
+var lr=0.25,path=[0];
+var v3=V($('#cv3'),function(){var last=path[path.length-1],xs=path.concat([0,6]);var lo=Math.min(-1,Math.min.apply(null,xs)-0.5),hi=Math.max(7,Math.max.apply(null,xs)+0.5);lo=Math.max(lo,-14);hi=Math.min(hi,20);
+  var ymax=Math.max(12,Math.min(400,Math.max(f3(lo),f3(hi))));var curve=[];for(var i=0;i<=120;i++){var x=lo+(hi-lo)*i/120;curve.push([x,f3(x)]);}
+  var shown=path.filter(function(x){return x>=lo&&x<=hi;});var steps=[];shown.forEach(function(x){steps.push([x,f3(x)]);});
+  var yt=[];var st=ymax<=15?2:ymax<=60?10:ymax<=150?25:100;for(var y=0;y<=ymax;y+=st)yt.push(y);
+  var xt=[];var xs2=(hi-lo)<=10?1:(hi-lo)<=20?2:5;for(var x2=Math.ceil(lo/xs2)*xs2;x2<=hi;x2+=xs2)xt.push(x2);
+  U.plot($('#cv3'),{xr:[lo,hi],yr:[0,ymax],xt:xt,yt:yt,xl:'x (우리가 고르는 값)',yl:'오차 f(x)',hlines:[{y:1,color:cssv('--gfp'),label:'바닥 1',left:true}],vlines:[{x:3,color:cssv('--gfp'),label:'x = 3'}],
+    series:[{pts:curve,color:'rgba(91,74,158,.55)',width:2.2},{pts:steps,color:cssv('--amber'),width:1.6,dots:4},{pts:[[last,f3(last)]].filter(function(p){return p[0]>=lo&&p[0]<=hi;}),color:cssv('--eye'),dots:7}],stamp:'설명용 예시',aria:'오차 곡선과 걸음'});});
+function up3(){var n=path.length-1,x=path[n];$('#m3a').textContent=n;$('#m3b').textContent=fmt(x,4);$('#m3c').textContent=fmt(f3(x),4);
+  if(n===0){$('#eq3').innerHTML='출발: x = 0, 오차 f(0) = (0 − 3)² + 1 = <b>10</b>, 기울기 = 2 × (0 − 3) = −6';}
+  else{var p=path[n-1];$('#eq3').innerHTML=n+'번째 걸음: 기울기 = 2 × ('+fmt(p,4)+' − 3) = '+fmt(g3(p),4)+' → 새 x = '+fmt(p,4)+' − '+fmt(lr,2)+' × ('+fmt(g3(p),4)+') = <b>'+fmt(x,4)+'</b>, 오차 = <i>'+fmt(f3(x),4)+'</i>';}
+  var kind=lr<0.999?'g':(lr<1.001?'a':'r');
+  var msg=kind==='g'?'보폭 '+fmt(lr,2)+': 걸을 때마다 바닥까지 남은 거리가 '+fmt(Math.abs(1-2*lr),2)+'배가 됩니다. 바닥 x = 3에 다가갑니다.':kind==='a'?'보폭 1.0: 0 → 6 → 0 → 6, 바닥을 사이에 두고 왔다 갔다만 합니다.':'보폭 '+fmt(lr,2)+': 걸을 때마다 바닥에서 '+fmt(Math.abs(1-2*lr),2)+'배씩 멀어집니다. 보폭이 너무 큽니다.';
+  U.ins($('#i3'),[[kind,msg],['m',n<3?'"한 걸음"을 서너 번 눌러 보세요. 그다음 보폭을 1.0, 1.1로 바꿔 비교해 보세요.':'오차가 '+(f3(x)<f3(path[0])?'처음 10에서 '+fmt(f3(x),3)+'으로 줄었습니다.':'처음 10보다 커졌습니다. 보폭을 줄여 보세요.')]]);v3.dirty=true;}
+$('#r3a').oninput=function(){lr=+this.value;$('#v3a').textContent=fmt(lr,2);path=[0];up3();};
+$('#b3s').onclick=function(){if(path.length>40)return;var x=path[path.length-1];path.push(x-lr*g3(x));up3();};
+$('#b3r').onclick=function(){path=[0];up3();};up3();
+
+/* ── 정리 표 ── */
+$('#sumtbl').innerHTML=F.map(function(f){return '<tr><td><b style="color:'+f.col+'">'+f.ko+'</b>'+(f.isNew?' <span class="badge8" style="font-size:11px;padding:0 6px;border-radius:999px;background:var(--amber-soft);color:var(--amber)">새로 더함</span>':'')+'</td><td>'+f.q+'</td><td>'+f.school+'</td><td class="n">'+DEG[f.id]+'</td><td class="n">'+(f.labs.length?f.labs.length+'편':'아직 없음')+'</td></tr>';}).join('');
+
+/* ── 대결 ── */
+var CARDS=[['리만 가설',['num','ana'],'소수(정수론)를 복소함수(해석학)로'],['경사하강법',['opt','ana'],'가장 낮은 곳(최적화)을 미분(해석학)으로'],['RSA 암호',['num','dis','alg'],'소수의 성질을 알고리즘과 나머지 계산으로'],['루빅스 큐브 풀이',['alg','dis'],'돌리기 규칙(군)과 컴퓨터 탐색'],['지구 위 최단 항로',['geo','ana','opt'],'굽은 면(기하) 위에서 가장 짧은 길 찾기']];
+$('#cards5').innerHTML=CARDS.map(function(c,i){return '<div><b>카드 '+(i+1)+' · '+c[0]+'</b>'+c[2]+'</div>';}).join('');
+U.Duel({el:'#duel',run:function(){var fly=0,robo=0;CARDS.forEach(function(c){if(c[1].length>=2)fly++;else robo++;});return {fly:fly,robo:robo};},
+ show:function(r,pred){
+  $('#d-tbl').innerHTML=CARDS.map(function(c){var two=c[1].length>=2;return '<tr><td>'+c[0]+'</td><td>'+c[1].map(function(id){return F[FI[id]].ko;}).join(' + ')+'</td><td class="n">'+c[1].length+'</td><td>'+(two?'초파리':'주판봇')+'</td></tr>';}).join('');
+  $('#d-bf').style.width=(r.fly/5*100)+'%';$('#d-br').style.width=(r.robo/5*100)+'%';$('#d-vf').textContent=r.fly+'점';$('#d-vr').textContent=r.robo+'점';
+  var flyWin=r.fly>r.robo;
+  $('#d-say').innerHTML=U.say('asst','asst_report','발표합니다. 다섯 장 모두 두 갈래 이상을 썼어요. RSA 암호와 최단 항로는 세 갈래예요.')+
+    U.say('sia','sia_signal','판정 신호 올립니다. '+r.fly+' 대 '+r.robo+'. 초파리 연구원 승입니다.',true)+
+    U.say('doc','doc_judge','주판봇 말처럼 목차에는 한 곳에만 실릴 수 있어요. 하지만 목차의 자리와 쓰인 도구는 다른 이야기예요. 원자료의 문구 그대로, 대부분의 연구는 적어도 두 갈래에 걸칩니다.')+
+    U.say('moa','moa_cheer','그럼 카드마다 선을 두 개 이상 그려서 지도에 붙일게요!',true);
+  U.fillImgs();$('#d-score').textContent='이번 판: '+(flyWin?'초파리 연구원 승 (F)':'주판봇 승 (R)');$('#d-pred').textContent=pred?('내 예상: '+(pred==='fly'?'초파리':'주판봇')+' → '+((pred==='fly')===flyWin?'맞힘':'빗나감')):'예상을 고르지 않았어요';
+  U.setMood($('#d-fly'),flyWin?'fly_arms':'fly_coffee');U.setMood($('#d-robo'),flyWin?'robo_sigh':'robo_happy');},
+ reset:function(){U.setMood($('#d-fly'),'fly_magnify');U.setMood($('#d-robo'),'robo_coin');}});
+
+/* ── 대사 ── */
+U.NAMES.x1='방청석 X1';U.NAMES.x2='방청석 X2';U.NAMES.x3='방청석 X3';
+var DLG={
+ hero:[["asst","asst_spark","박사님, 수학은 모두 몇 가지예요? 연구실 해설이 서른 편이 넘었는데, 어디가 어디인지 헷갈려요."],
+       ["doc","doc_front","좋은 질문이에요. 오늘은 지도를 한 장 펼쳐 볼게요. 처음엔 다들 헷갈리니 천천히 가도 괜찮아요."],
+       ["sia","sia_guide","갈래마다 대표 질문을 하나씩 정리해 두겠습니다."],
+       ["moa","moa_sparkle","저는 갈래마다 연구실 해설을 붙여 볼게요!"],
+       ["robo","robo_coin","간단하지! 목차 하나에 연구 하나. 딱딱 나뉘어 있을걸?"],
+       ["fly","fly_magnify","정말 딱딱 나뉘는지는 선을 그어 보면 알겠지."]],
+ c1a:[["doc","doc_think","새로 들어온 동료가 \"역전파가 어렵다\"고 하면, 무엇부터 복습하라고 하시겠어요? 그 질문에 답하려고 지도를 봅니다."],
+      ["asst","asst_smile","점을 하나씩 눌러 볼게요. 먼저 점선으로 그린 최적화부터요."]],
+ c1:[["asst","asst_shock","박사님, 기초·논리는 선이 두 개뿐이에요. 덜 중요한 갈래인가요?"],
+     ["doc","doc_board","아니에요. 집합과 증명은 모든 갈래가 쓰는 언어라, 오히려 바닥에 깔려 있어서 선으로 그리기 어려운 거예요."],
+     ["robo","robo_calc","선이 많은 쪽이 이기는 거지? 대수·이산·최적화가 공동 1등!"],
+     ["fly","fly_point","선의 수는 이 지도가 고른 다리의 수일 뿐이야. 점을 눌러서 다리 이름을 읽어 봐."],
+     ["x1","x1_hint","(힌트 카드) \"선이 적다 ≠ 덜 중요하다\""]],
+ c2a:[["doc","doc_think","재고 문제가 표로는 안 풀리는데, 거래처를 점과 선으로 그려 보니 길이 보인 적 있나요? 그게 다리를 건너는 경험이에요."],
+      ["sia","sia_smile","다리 이름이 낯설어도 괜찮습니다. 앞말과 뒷말만 보면 됩니다."]],
+ c2:[["asst","asst_report","해석적 정수론을 고르면 정수론과 해석학 사이 선이 굵어져요."],
+     ["robo","robo_happy","리만 가설은 정수론 목차에 있으니 정수론 문제야. 끝!"],
+     ["fly","fly_point","그 정수론 문제를 무슨 도구로 푸는지 봐. 버튼을 눌러 선 양 끝을 확인해."],
+     ["x2","x2_hint","(…조용히 자를 선 양 끝에 댄다)"]],
+ c3a:[["doc","doc_think","배송 비용이 가장 적게 드는 경로, 오차가 가장 작은 모델. 둘 다 \"가장 좋은 것 찾기\"예요. 이 질문은 어느 갈래에 있을까요?"],
+      ["asst","asst_smile","여기서 수식이 한 번 나와요. 시아랑 숫자로 천천히 풀어 볼게요. 멈춰도 괜찮아요."]],
+ c3:[["sia","sia_think","하루, 보폭을 크게 하면 더 빨리 바닥에 닿지 않나요?"],
+     ["asst","asst_report","조금은 그래. 그런데 너무 크면 바닥을 건너뛰어 버려."],
+     ["robo","robo_coin","보폭은 클수록 좋아! 1.1로 한 번에 끝내자!"],
+     ["fly","fly_point","그럼 보폭을 1.1로 놓고 '한 걸음'을 다섯 번 눌러 봐. 오차가 어떻게 되는지."],
+     ["x3","x3_hint","(짝짝짝) 바닥 x = 3에 초록 깃발을 꽂아 둔다."]],
+ aic:[["robo","robo_happy","AI가 정리해 줬으니 이대로 지도에 쓰자! 일곱 분야, 깔끔하잖아."],
+      ["doc","doc_think","잠깐, 숫자의 출처가 어디일까요? 근거가 있는 주장인가요? 아래 세 질문에 답해 봅시다."],
+      ["x2","x2_hint","(…조용히 'MSC 63' 카드를 내민다)"]],
+ outro:[["doc","doc_magic","오늘의 세 줄입니다.<br>① 수학은 크게 여덟 갈래로 묶을 수 있고, 갈래마다 대표 질문이 하나씩 있다.<br>② 갈래 사이에는 다리가 있고, 대부분의 연구는 두 갈래 이상에 걸친다.<br>③ 최적화는 다섯 갈래의 도구를 빌려 \"가장 좋은 것\"을 찾는 여덟 번째 갈래다."],
+        ["fly","fly_arms","목차의 자리와 쓰는 도구는 달라. 분류는 약속이지 사실이 아니야."],
+        ["robo","robo_sigh","딱딱 나뉜다고 했다가 0점… 다음엔 선부터 세어 볼게."],
+        ["asst","asst_proud","이제 새 해설을 보면 지도에서 어디쯤인지 먼저 찾아볼래요. 비어 있는 기초·논리도요!"],
+        ["sia","sia_smile","갈래별 대표 질문 여덟 개, 정리해 두었습니다."],
+        ["moa","moa_cheer","지도에 연구실 해설도 모두 붙였어요!"],
+        ["x3","x3_hint","(짝짝짝)"]]
+};
+U.dialogues(DLG);
+var CAST=[["doc","doc_front","박사","상황 질문을 던지고 지도를 펼쳐 정리해요."],["asst","asst_smile","조수 하루","\"수학은 몇 가지예요?\"를 묻고, 시아와 수식을 풀어요."],["sia","sia_smile","인턴 시아","대표 질문을 정리하고, 대결 심판을 맡아요."],["moa","moa_sparkle","인턴 모아","갈래마다 연구실 해설을 붙이고, 연구 카드를 내밀어요."],["fly","fly_magnify","초파리 연구원","의심하는 쪽. 선을 세어 확인해요."],["robo","robo_coin","주판봇","확신하는 쪽. 목차 하나면 끝이라고 믿어요."]];
+$('#castgrid').innerHTML=CAST.map(function(c){return '<div class="castc" style="--cc:var(--c-'+c[0]+')"><img src="'+U.spr(c[1])+'" alt="" aria-hidden="true"><div><b>'+c[2]+'</b><p>'+c[3]+'</p></div></div>';}).join('');
+$('#secretrow').innerHTML=[['x1','힌트 카드 담당. 막힐 때 한 줄 힌트를 들어요.'],['x2','자와 카드 담당. 조용히 근거를 내밀어요.'],['x3','박수와 깃발 담당. 바닥에 깃발을 꽂아요.']].map(function(x,i){return U.say(x[0],x[0]+'_hint',x[1],i%2===1);}).join('');
+$('#secretbtn').onclick=function(){var r=$('#secretrow');r.hidden=!r.hidden;this.setAttribute('aria-expanded',String(!r.hidden));this.textContent=r.hidden?'방청석 소개 보기 (X1·X2·X3)':'방청석 소개 닫기';};
+U.fillImgs();
+
+/* ── AI 판단 코너 ── */
+var AIFB=[['MSC2020의 최상위 분류는 63개입니다. "일곱"은 이 원자료가 고른 묶음일 뿐, 국제 분류표의 수가 아닙니다.','AI가 쓴 "일곱"은 출처가 없습니다. MSC2020 공식 안내에 따르면 최상위 분류는 63개입니다.'],
+ ['MSC에는 49번(변분법·최적 제어·최적화)과 90번(운영과학·수리계획)이 있습니다. 공장에서 쓰인다고 수학이 아닌 것은 아닙니다.','쓰이는 곳이 공학이어도 이론은 수학입니다. MSC에 최적화를 다루는 분류(49번·90번)가 따로 있습니다.'],
+ ['분류가 어디든, RSA는 큰 소수 두 개의 곱이 쉽게 쪼개지지 않는다는 정수론의 성질을 씁니다. "어디에 꽂혔나"와 "무엇을 알아야 하나"는 다른 질문입니다.','서가 번호가 이산수학이어도 내용은 소수의 성질(정수론)에 기댑니다. 결론이 앞 문장에서 따라 나오지 않습니다.']];
+U.$$('[data-aic]').forEach(function(box){var q=+box.dataset.aic,fb=box.nextElementSibling;U.$$('button',box).forEach(function(b){b.setAttribute('aria-pressed','false');b.onclick=function(){U.$$('button',box).forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');var ok=b.dataset.v==='1';fb.innerHTML='<b style="color:var('+(ok?'--gfp':'--eye')+')">'+(ok?'맞아요':'다시 보기')+'</b> '+AIFB[q][ok?0:1];};});});
+
+/* ── 용어·퀴즈 ── */
+U.Gloss({
+ '갈래':['갈래','지도','이 페이지가 크게 묶은 수학의 분야. 여기서는 여덟 개.'],
+ '다리':['다리','지도','두 갈래가 함께 쓰는 과목. 지도의 선 하나.'],
+ 'MSC':['MSC (수학 주제 분류)','분류','수학 논문 국제 분류표. 2020년판 최상위 분류는 63개.'],
+ '최적화':['최적화','갈래','정해진 조건 안에서 가장 좋은(가장 작거나 큰) 값을 찾는 분야.'],
+ '기울기':['기울기','해석학','값을 조금 바꿀 때 결과가 얼마나 변하는지. 미분으로 잰다.'],
+ '보폭':['보폭 (학습률)','최적화','기울기 반대쪽으로 한 번에 움직이는 크기.'],
+ '군':['군','대수','더하기·돌리기처럼 되돌릴 수 있는 계산 규칙을 모은 구조.'],
+ '제타 함수':['제타 함수','해석적 정수론','소수의 분포와 이어진 복소함수. 리만 가설의 주인공.'],
+ '측도론':['측도론','해석학','길이·넓이·확률을 잴 수 있는 방법을 엄밀하게 다루는 분야.']
+},['갈래','다리','MSC','최적화','기울기','보폭','군','제타 함수','측도론']);
+U.Study({quiz:{
+ c1:[{q:'중학교에서 배운 소인수분해는 어느 갈래에 가장 가까울까?',o:['정수론','해석학','기하·위상'],a:0,why:'소수와 약수·배수는 정수론의 대표 주제입니다.',hint:'지도에서 "소수는 어떻게 흩어져 있나?"를 묻는 점.'},
+     {q:'이 지도에서 기초·논리에 선이 두 개뿐인 까닭으로 알맞은 것은?',o:['덜 중요한 갈래라서','모든 갈래의 바닥에 깔린 언어라 선으로 그리기 어려워서','수학이 아니라서'],a:1,why:'선의 수는 이 지도가 고른 다리의 수일 뿐, 중요도가 아닙니다.',hint:'박사의 대답을 다시 보세요.'}],
+ c2:[{q:'"해석적 정수론"에서 도구 역할을 하는 갈래는?',o:['정수론','해석학','확률·통계'],a:1,why:'앞말이 도구, 뒷말이 대상입니다. 복소함수(해석학)로 소수(정수론)를 봅니다.',hint:'이름의 앞말.'},
+     {q:'오늘날 확률론이 공식적으로 세워진 기초는?',o:['측도론','그래프 이론','선형계획법'],a:0,why:'확률을 "넓이를 재는 방법"인 측도로 정의합니다.',hint:'세 번째 다리 버튼.'}],
+ c3:[{q:'f(x) = (x − 3)² + 1, 보폭 0.25, x = 0에서 한 걸음 가면 새 x는?',o:['0.75','1.5','6'],a:1,why:'기울기 2 × (0 − 3) = −6, 새 x = 0 − 0.25 × (−6) = 1.5.',hint:'x − 보폭 × 기울기.'},
+     {q:'같은 곡선에서 보폭을 1.1로 하면?',o:['바닥에 더 빨리 닿는다','바닥에서 점점 멀어진다','처음 자리에 멈춘다'],a:1,why:'걸을 때마다 바닥과의 거리가 |1 − 2 × 1.1| = 1.2배가 되어 멀어집니다.',hint:'실험에서 1.1로 다섯 걸음.'}],
+ duel:[{q:'주판봇이 진 까닭은?',o:['카드를 잘못 읽어서','목차에 실린 자리와 실제로 쓰인 도구를 같은 것으로 봐서','계산을 틀려서'],a:1,why:'연구는 목차 한 곳에 실려도, 푸는 데는 두 갈래 이상의 도구를 씁니다.',hint:'박사의 판정.'}]
+}});
+U.start();
+})();
+</script>
+</body>
+</html>

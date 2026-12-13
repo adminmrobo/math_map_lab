@@ -1,0 +1,1074 @@
+{
+ "version": "1.3",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/map-of-mathematics",
+   "type": "Concept",
+   "label": {
+    "ko": "수학 지도(여덟 갈래)",
+    "en": "Map of mathematics (eight families)"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "수학을 여덟 갈래와 그 사이의 다리로 묶어 그린 연결망."
+   }
+  },
+  {
+   "id": "lab:concept/family-logic",
+   "type": "Concept",
+   "label": {
+    "ko": "기초·논리",
+    "en": "Foundations and logic"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "logic",
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "집합·논리·증명론·모형이론. 증명이 무엇에서 출발하는지 묻는다."
+   }
+  },
+  {
+   "id": "lab:concept/family-alg",
+   "type": "Concept",
+   "label": {
+    "ko": "대수",
+    "en": "Algebra"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "군·환·체·선형대수. 계산 규칙의 구조를 묻는다."
+   }
+  },
+  {
+   "id": "lab:concept/family-num",
+   "type": "Concept",
+   "label": {
+    "ko": "정수론",
+    "en": "Number theory"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "소수·디오판토스 방정식·해석적 정수론."
+   }
+  },
+  {
+   "id": "lab:concept/family-geo",
+   "type": "Concept",
+   "label": {
+    "ko": "기하·위상",
+    "en": "Geometry and topology"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "유클리드 기하·미분기하·다양체·위상수학."
+   }
+  },
+  {
+   "id": "lab:concept/family-ana",
+   "type": "Concept",
+   "label": {
+    "ko": "해석학",
+    "en": "Analysis"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "미적분·실해석·복소해석·함수해석·미분방정식."
+   }
+  },
+  {
+   "id": "lab:concept/family-dis",
+   "type": "Concept",
+   "label": {
+    "ko": "이산수학",
+    "en": "Discrete mathematics"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "조합론·그래프 이론·알고리즘·암호학."
+   }
+  },
+  {
+   "id": "lab:concept/family-prob",
+   "type": "Concept",
+   "label": {
+    "ko": "확률·통계",
+    "en": "Probability and statistics"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "stats",
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "확률·확률과정·통계."
+   }
+  },
+  {
+   "id": "lab:concept/family-opt",
+   "type": "Concept",
+   "label": {
+    "ko": "최적화",
+    "en": "Optimization"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "조건 안에서 가장 좋은 값을 찾는 분야. 이 페이지가 여덟 번째 갈래로 더함."
+   }
+  },
+  {
+   "id": "lab:concept/algebraic-topology",
+   "type": "Concept",
+   "label": {
+    "ko": "대수적 위상수학",
+    "en": "Algebraic topology"
+   },
+   "page": "index",
+   "anchor": "#c2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "도형의 구멍을 군으로 센다."
+   }
+  },
+  {
+   "id": "lab:concept/analytic-number-theory",
+   "type": "Concept",
+   "label": {
+    "ko": "해석적 정수론",
+    "en": "Analytic number theory"
+   },
+   "page": "index",
+   "anchor": "#c2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "소수의 분포를 복소함수(제타 함수)로 본다."
+   }
+  },
+  {
+   "id": "lab:concept/measure-theoretic-probability",
+   "type": "Concept",
+   "label": {
+    "ko": "측도론적 확률",
+    "en": "Measure-theoretic probability"
+   },
+   "page": "index",
+   "anchor": "#c2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "확률을 넓이처럼 엄밀하게 정의한다."
+   }
+  },
+  {
+   "id": "lab:concept/cryptography",
+   "type": "Concept",
+   "label": {
+    "ko": "암호학",
+    "en": "Cryptography"
+   },
+   "page": "index",
+   "anchor": "#fix",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "소수의 성질을 알고리즘으로 바꿔 비밀을 지킨다."
+   }
+  },
+  {
+   "id": "lab:concept/gradient-descent",
+   "type": "Concept",
+   "label": {
+    "ko": "경사하강법",
+    "en": "Gradient descent"
+   },
+   "page": "index",
+   "anchor": "#c3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "기울기의 반대쪽으로 한 걸음씩 움직여 바닥을 찾는다."
+   }
+  },
+  {
+   "id": "lab:concept/learning-rate",
+   "type": "Concept",
+   "label": {
+    "ko": "보폭(학습률)",
+    "en": "Learning rate"
+   },
+   "page": "index",
+   "anchor": "#c3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "기울기 반대쪽으로 한 번에 움직이는 크기. 이 예에서는 1보다 작아야 바닥에 다가간다."
+   }
+  },
+  {
+   "id": "lab:concept/msc2020",
+   "type": "Concept",
+   "label": {
+    "ko": "MSC2020 (수학 주제 분류)",
+    "en": "Mathematics Subject Classification 2020"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "수학 논문 국제 분류표. 최상위 분류 63개."
+   }
+  },
+  {
+   "id": "lab:claim/most-research-crosses-two",
+   "type": "Claim",
+   "label": {
+    "ko": "대부분의 연구는 두 갈래 이상에 걸친다",
+    "en": "Most research crosses at least two families"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "원자료의 문구. 대결의 연구 카드 다섯 장으로 확인."
+   }
+  },
+  {
+   "id": "lab:claim/optimization-eighth-family",
+   "type": "Claim",
+   "label": {
+    "ko": "최적화를 여덟 번째 갈래로 더함",
+    "en": "Optimization added as an eighth family"
+   },
+   "page": "index",
+   "anchor": "#c3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "해석학·대수·확률에 흩어진 \"가장 좋은 것 찾기\"를 하나의 갈래로 세우고 다섯 갈래로 다리를 놓는다."
+   }
+  },
+  {
+   "id": "lab:claim/classification-is-a-choice",
+   "type": "Claim",
+   "label": {
+    "ko": "분류는 약속이다",
+    "en": "Classification is a choice"
+   },
+   "page": "index",
+   "anchor": "#aic",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "\"정확히 몇 개\"는 묶는 방법에 따라 달라진다. MSC는 63개, 원자료는 7개, 이 페이지는 8개."
+   }
+  },
+  {
+   "id": "lab:analogy/library-shelves",
+   "type": "Analogy",
+   "label": {
+    "ko": "도서관 서가",
+    "en": "Library shelves"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:analogy/foggy-mountain",
+   "type": "Analogy",
+   "label": {
+    "ko": "안개 낀 산에서 내려오기",
+    "en": "Descending a foggy mountain"
+   },
+   "page": "index",
+   "anchor": "#c3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:sim/mm-map",
+   "type": "Simulation",
+   "label": {
+    "ko": "여덟 갈래 지도",
+    "en": "Eight-family map"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:sim/mm-bridge",
+   "type": "Simulation",
+   "label": {
+    "ko": "다리 고르기",
+    "en": "Pick a bridge"
+   },
+   "page": "index",
+   "anchor": "#c2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:sim/mm-step",
+   "type": "Simulation",
+   "label": {
+    "ko": "보폭 바꿔 한 걸음",
+    "en": "Gradient step with learning rate"
+   },
+   "page": "index",
+   "anchor": "#c3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:limitation/map-is-chosen",
+   "type": "Limitation",
+   "label": {
+    "ko": "여덟 갈래·열여섯 다리는 이 페이지가 고른 묶음",
+    "en": "The eight families and sixteen bridges are a chosen grouping"
+   },
+   "page": "index",
+   "anchor": "#sum",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:limitation/single-valley",
+   "type": "Limitation",
+   "label": {
+    "ko": "골짜기가 하나인 곡선",
+    "en": "Single-valley curve"
+   },
+   "page": "index",
+   "anchor": "#c3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:question/logic-gap",
+   "type": "Question",
+   "label": {
+    "ko": "기초·논리 갈래의 연구실 해설은 무엇이 될까?",
+    "en": "What should the foundations and logic explainer be?"
+   },
+   "page": "index",
+   "anchor": "#sum",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:work/matharium_map_of_mathematics",
+   "type": "Work",
+   "label": {
+    "ko": "matharium: A map of mathematics",
+    "en": "matharium infographic"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:work/msc2020",
+   "type": "Work",
+   "label": {
+    "ko": "MSC2020",
+    "en": "Mathematics Subject Classification 2020"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/mm-c1-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "c1 문제 1",
+    "en": "Quiz c1-1"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/mm-c1-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "c1 문제 2",
+    "en": "Quiz c1-2"
+   },
+   "page": "index",
+   "anchor": "#c1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/mm-c2-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "c2 문제 1",
+    "en": "Quiz c2-1"
+   },
+   "page": "index",
+   "anchor": "#c2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/mm-c2-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "c2 문제 2",
+    "en": "Quiz c2-2"
+   },
+   "page": "index",
+   "anchor": "#c2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/mm-c3-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "c3 문제 1",
+    "en": "Quiz c3-1"
+   },
+   "page": "index",
+   "anchor": "#c3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/mm-c3-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "c3 문제 2",
+    "en": "Quiz c3-2"
+   },
+   "page": "index",
+   "anchor": "#c3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/mm-duel-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "duel 문제 1",
+    "en": "Quiz duel-1"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math-map",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/family-logic",
+   "p": "lab:partOf",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/family-logic",
+   "p": "lab:broader",
+   "o": "lab:area/math-foundations",
+   "anchor": "#c1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/family-alg",
+   "p": "lab:partOf",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/family-alg",
+   "p": "lab:broader",
+   "o": "lab:area/math-abstract-algebra",
+   "anchor": "#c1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/family-num",
+   "p": "lab:partOf",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/family-num",
+   "p": "lab:broader",
+   "o": "lab:area/math-number-theory",
+   "anchor": "#c1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/family-geo",
+   "p": "lab:partOf",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/family-ana",
+   "p": "lab:partOf",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/family-ana",
+   "p": "lab:broader",
+   "o": "lab:area/math-real-analysis",
+   "anchor": "#c1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/family-dis",
+   "p": "lab:partOf",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/family-dis",
+   "p": "lab:broader",
+   "o": "lab:area/math-discrete",
+   "anchor": "#c1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/family-prob",
+   "p": "lab:partOf",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/family-prob",
+   "p": "lab:broader",
+   "o": "lab:area/math-measure",
+   "anchor": "#c1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/family-opt",
+   "p": "lab:partOf",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/family-opt",
+   "p": "lab:broader",
+   "o": "lab:area/math-optimization-theory",
+   "anchor": "#c1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/algebraic-topology",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-alg",
+   "anchor": "#c2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/algebraic-topology",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-geo",
+   "anchor": "#c2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/analytic-number-theory",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-num",
+   "anchor": "#c2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/analytic-number-theory",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-ana",
+   "anchor": "#c2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/measure-theoretic-probability",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-ana",
+   "anchor": "#c2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/measure-theoretic-probability",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-prob",
+   "anchor": "#c2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/cryptography",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-num",
+   "anchor": "#fix",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/cryptography",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-dis",
+   "anchor": "#fix",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/gradient-descent",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-opt",
+   "anchor": "#c3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/gradient-descent",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-ana",
+   "anchor": "#c3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/learning-rate",
+   "p": "lab:partOf",
+   "o": "lab:concept/gradient-descent",
+   "anchor": "#c3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/msc2020",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:sim/mm-map",
+   "p": "lab:demonstratedBy",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/map-of-mathematics",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/mm-map",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/analytic-number-theory",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/mm-bridge",
+   "anchor": "#c2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/gradient-descent",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/mm-step",
+   "anchor": "#c3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/map-of-mathematics",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/map-is-chosen",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/gradient-descent",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/single-valley",
+   "anchor": "#c3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/family-logic",
+   "p": "lab:raises",
+   "o": "lab:question/logic-gap",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/library-shelves",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/foggy-mountain",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/gradient-descent",
+   "anchor": "#c3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/optimization-eighth-family",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/family-opt",
+   "anchor": "#c3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/most-research-crosses-two",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/classification-is-a-choice",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/msc2020",
+   "anchor": "#aic",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/mm-c1-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/mm-c1-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/map-of-mathematics",
+   "anchor": "#c1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/mm-c2-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/analytic-number-theory",
+   "anchor": "#c2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/mm-c2-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/analytic-number-theory",
+   "anchor": "#c2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/mm-c3-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/gradient-descent",
+   "anchor": "#c3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/mm-c3-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/gradient-descent",
+   "anchor": "#c3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/mm-duel-1",
+   "p": "lab:assesses",
+   "o": "lab:claim/most-research-crosses-two",
+   "anchor": "#duel",
+   "confidence": "high"
+  }
+ ]
+}
